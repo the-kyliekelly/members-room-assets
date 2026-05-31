@@ -1,0 +1,1 @@
+# members-room-assets
